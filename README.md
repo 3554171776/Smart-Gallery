@@ -4,9 +4,9 @@ Smart Gallery 智能相册
  
 演示与反馈
  
-- 官网演示：https://www.luohuayu.cn/photo.html
+- 官网演示：https://www.biubiubiu.me/photo.html
 - BUG 反馈：3554171776@qq.com
-- Typecho 交流吹水群：1085133522
+
  
 如果插件对你有帮助，记得点亮小星星 ✨
  
